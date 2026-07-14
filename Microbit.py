@@ -29,8 +29,7 @@ def emptydailysales():
     dailyjum4 = 0
 
 def on_button_pressed_ab():
-    esp8266.send_telegram_message("8832249744:AAFEmgsvYo11NK_DT1DzxvY5muz69Ut2o64",
-        "-1004415034840",
+    esp8266.send_telegram_message("<ur_chat_id>
         "pendapatan pada hari ini ialah RM" + ("" + str(pendapatan)) + "milo telah di restok sebanyak" + ("" + str(rstokmilo)) + "kali. roti pula telah di restok sebanyak" + ("" + str(restokroti)) + "kali. aiskrim pula telah direstok" + ("" + str(restokaiskrim)) + "Bagi Macaroni pula" + ("" + str(rstok_mac)))
     if esp8266.is_telegram_message_sent():
         basic.show_icon(IconNames.MEH)
@@ -38,7 +37,7 @@ def on_button_pressed_ab():
         basic.show_icon(IconNames.NO)
     emptytempvals()
     restock()
-    esp8266.upload_thingspeak("GWUEQXK8LL4US6XF",
+    esp8266.upload_thingspeak("<writeAPIkey>",
         dailyjum1,
         dailyjum2,
         dailyjum3,
@@ -98,7 +97,7 @@ if esp8266.is_esp8266_initialized():
     basic.show_icon(IconNames.HEART)
 else:
     basic.show_icon(IconNames.NO)
-esp8266.connect_wi_fi("Yfi", "aiysh342")
+esp8266.connect_wi_fi("<username>", "<passw>")
 if esp8266.is_wifi_connected():
     basic.show_icon(IconNames.HEART)
 else:
