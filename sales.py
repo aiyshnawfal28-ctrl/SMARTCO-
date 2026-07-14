@@ -5,8 +5,8 @@ import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-channel_id = 'GWUEQXK8LL4US6XF'   # your write channel ID from the microbit code
-read_api_key = 'T8D55CL2RDLGVFI5'  # <-- double check this is the READ key for THIS channel
+channel_id = '<your_channel_id>'   # your write channel ID from the microbit code
+read_api_key = '<read_api_key>'  # <-- double check this is the READ key for THIS channel
 
 item_fields = ['field1', 'field2', 'field3', 'field4']
 item_names = ['milo', 'roti', 'aiskrim', 'Macaroni']
