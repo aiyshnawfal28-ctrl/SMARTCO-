@@ -1,13 +1,8 @@
 # SMARTCO-
 by: Aiysh, Ammar , Umar
 
-#SETUP
-copy the Microbit.py and paste it to makecode website.
-replace anything with <> with what it's asking for
-ex: <username> 
-to <HEllo3> 
-the same goes for anything in the sales.py
-to transfer data from Thingspeak to a csv run the sales.py in your IDE
-for the train_model.py just insert your csv file into the df = pd.read_csv() and run the code. AI explaination for the code is also included.
-the sales_data.csv here is just an example.
-
+access this website to see your data
+https://bm6rxsj5-5000.asse.devtunnels.ms/
+**#MICROBIT**
+insert the needed info into these <> brackets and then paste the code into a file in https://makecode.microbit.org/ 
+plug in the usb cable from the SMARTCO into your laptop and upload the code.
